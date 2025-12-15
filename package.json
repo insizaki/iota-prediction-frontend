@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@iota/dapp-kit": "^0.8.0",
+    "@iota/iota-sdk": "^1.9.1",
+    "@tanstack/react-query": "^5.90.12",
+    "lucide-react": "^0.561.0",
     "next": "16.0.10",
     "react": "19.2.1",
     "react-dom": "19.2.1"
@@ -22,5 +26,8 @@
     "eslint-config-next": "16.0.10",
     "tailwindcss": "^4",
     "typescript": "^5"
+  },
+  "overrides": {
+    "@iota/iota-sdk": "$@iota/iota-sdk"
   }
 }
